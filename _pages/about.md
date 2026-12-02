@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am Junteng Liu, a first-year PhD candidate at [HKUST NLP Group](#education). My research focuses on natural language processing and machine learning.
+I am Junteng Liu, a first-year PhD candidate at HKUST NLP Group. My research focuses on natural language processing and machine learning.
 
-Professor Junxian He is my PhD supervisor. He previously advised me during my undergraduate studies at Shanghai Jiao Tong University (SJTU).
+My PhD supervisor is Professor Junxian He of HKUST NLP Group. He previously advised me during my undergraduate studies at Shanghai Jiao Tong University (SJTU).
 
 ## Education
 
